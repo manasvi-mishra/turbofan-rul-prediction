@@ -1,0 +1,26 @@
+{
+  "validation_holdout_engines": {
+    "MAE": 11.8474,
+    "RMSE": 16.411,
+    "R2": 0.8452,
+    "n_rows": 4070
+  },
+  "official_test_set_FD001": {
+    "MAE": 13.7587,
+    "RMSE": 18.7509,
+    "R2": 0.7964,
+    "n_engines": 100
+  },
+  "model": "GradientBoostingRegressor",
+  "hyperparameters": {
+    "n_estimators": 150,
+    "max_depth": 3,
+    "learning_rate": 0.08,
+    "subsample": 0.8,
+    "random_state": 42
+  },
+  "rul_cap": 125,
+  "rolling_window": 5,
+  "n_features": 45,
+  "train_time_seconds": 84.36
+}
